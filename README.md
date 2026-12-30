@@ -2,6 +2,10 @@
 
 A feature-rich **Scientific Calculator built using Java Swing**, designed to perform basic arithmetic and advanced scientific calculations through an interactive, modern, dark-themed graphical user interface.
 
+## 📸 Application Preview
+
+![Java Scientific Calculator](scientific-calculator.png)
+
 ## &#x20;Project Overview
 
 The Java Scientific Calculator is a desktop-based application developed using Java and the Swing GUI framework. It combines everyday mathematical operations with advanced scientific functionality in a single application.
